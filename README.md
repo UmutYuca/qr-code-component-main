@@ -2,14 +2,18 @@
 
 ## Overview
 
+A simple and responsive QR code component built with HTML and CSS.
+This project was created as part of a Frontend Mentor challenge.
+
 ### Screenshot
 
 ![QR Code Component](./screenshot.jpg)
 
 ### Links
 
-- Solution URL: [solution URL](https://your-solution-url.com)
-- Live Site URL: [live site URL](https://your-live-site-url.com)
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/qr-code-component-solution-LB0EOXuC_2)
+- Live Site URL: [Live Demo](https://qr-code-component-main-henna-ten.vercel.app/)
+- Repository URL: [GitHub Repository](https://github.com/UmutYuca/qr-code-component-mainL)
 
 ## My process
 
@@ -22,10 +26,10 @@
 
 ### What I learned
 
-- Using semantic HTML elements to structure a page.
-- Centering elements with Flexbox.
-- Creating responsive layouts with CSS.
-- Using CSS custom properties for reusable colors.
+- I learned how to center elements using Flexbox.
+- I practiced creating responsive layouts using max-width and percentage-based widths.
+- I learned how to use CSS custom properties to manage colors.
+- I practiced using semantic HTML elements.
 
 ### Continued development
 
