@@ -11,9 +11,14 @@ This project was created as part of a Frontend Mentor challenge.
 
 ### Links
 
+<<<<<<< HEAD
 - Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/qr-code-component-solution-LB0EOXuC_2)
 - Live Site URL: [Live Demo](https://qr-code-component-main-henna-ten.vercel.app/)
 - Repository URL: [GitHub Repository](https://github.com/UmutYuca/qr-code-component-mainL)
+=======
+- Solution URL: [solution URL](https://your-solution-url.com)
+- Live Site URL: [live site URL]([https://your-live-site-url.com](https://github.com/UmutYuca/qr-code-component-main.git))
+>>>>>>> 3c98061f6d4aa988e2dcfa8e70c5392eb167a829
 
 ## My process
 
