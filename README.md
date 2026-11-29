@@ -9,7 +9,7 @@
 ### Links
 
 - Solution URL: [solution URL](https://your-solution-url.com)
-- Live Site URL: [live site URL](https://your-live-site-url.com)
+- Live Site URL: [live site URL]([https://your-live-site-url.com](https://github.com/UmutYuca/qr-code-component-main.git))
 
 ## My process
 
